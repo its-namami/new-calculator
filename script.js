@@ -27,3 +27,8 @@ class Calculator {
 
 const output = document.querySelector("#output");
 const input = document.querySelector("#input");
+
+input.addEventListener("pointerdown", (e) => {
+  switch (e.target.parentElement.id) {
+  }
+});
