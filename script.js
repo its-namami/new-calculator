@@ -49,5 +49,9 @@ input.addEventListener("pointerdown", (e) => {
   case "numbers":
     calculator.numbers[e.target.id]();
     break;
+
+  case "operators":
+    calculator.operators[e.target.id]();
+    break;
   }
 });
