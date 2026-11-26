@@ -1,2 +1,29 @@
+class Calculator {
+  #numbers = [
+    { number: "", decimalAt: -1 },
+    { number: "", decimalAt: -1 },
+  ];
+  
+  operator = null;
+
+  get activeNumber() {
+    const pos = this.operator ? 1 : 0;
+    return this.#numbers[pos];
+  }
+
+  numbers = {
+    0: () => this.activeNumber.number += "0",
+    1: () => this.activeNumber.number += "1",
+    2: () => this.activeNumber.number += "2",
+    3: () => this.activeNumber.number += "3",
+    4: () => this.activeNumber.number += "4",
+    5: () => this.activeNumber.number += "5",
+    6: () => this.activeNumber.number += "6",
+    7: () => this.activeNumber.number += "7",
+    8: () => this.activeNumber.number += "8",
+    9: () => this.activeNumber.number += "9",
+  };
+}
+
 const output = document.querySelector("#output");
 const input = document.querySelector("#input");
