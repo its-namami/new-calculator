@@ -38,6 +38,13 @@ class Calculator {
       this.operator = "/";
     },
   };
+
+  decimal = {
+    set: () => {
+      const number = this.activeNumber;
+      number.decimalAt = number.number.length;
+    },
+  };
 }
 
 const output = document.querySelector("#output");
