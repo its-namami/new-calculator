@@ -23,6 +23,21 @@ class Calculator {
     8: () => this.activeNumber.number += "8",
     9: () => this.activeNumber.number += "9",
   };
+
+  operators = {
+    "+": () => {
+      this.operator = "+";
+    },
+    "-": () => {
+      this.operator = "-";
+    },
+    "*": () => {
+      this.operator = "*";
+    },
+    "/": () => {
+      this.operator = "/";
+    },
+  };
 }
 
 const output = document.querySelector("#output");
