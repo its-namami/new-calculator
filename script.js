@@ -103,6 +103,8 @@ class Calculator {
     },
 
     c: () => {
+      this.#numbers = [{number:""}, {number:""}];
+      this.operator = null;
     },
     
     del: () => {
