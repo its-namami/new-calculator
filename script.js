@@ -57,14 +57,14 @@ class Calculator {
   
   operators = {
     "+": () => {
-      if (this.operator) {
+      if (this.operator && this.activeNumber.number != '') {
         this.control["="]();
       }
 
       this.operator = "+";
     },
     "-": () => {
-      if (this.operator) {
+      if (this.operator && this.activeNumber.number != '') {
         this.control["="]();
       }
 
@@ -75,14 +75,14 @@ class Calculator {
       }
     },
     "*": () => {
-      if (this.operator) {
+      if (this.operator && this.activeNumber.number != '') {
         this.control["="]();
       }
 
       this.operator = "*";
     },
     "/": () => {
-      if (this.operator) {
+      if (this.operator && this.activeNumber.number != '') {
         this.control["="]();
       }
 
