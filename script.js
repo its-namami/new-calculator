@@ -23,15 +23,30 @@ class Calculator {
 
   operators = {
     "+": () => {
+      if (this.operator) {
+        this.control["="]();
+      }
+
       this.operator = "+";
     },
     "-": () => {
-      this.operator = "-";
+      if (this.operator) {
+        this.control["="]();
+      }
+        this.operator = "-";
     },
     "*": () => {
+      if (this.operator) {
+        this.control["="]();
+      }
+
       this.operator = "*";
     },
     "/": () => {
+      if (this.operator) {
+        this.control["="]();
+      }
+
       this.operator = "/";
     },
   };
@@ -64,7 +79,6 @@ const output = document.querySelector("#output");
 const input = document.querySelector("#input");
 const calculator = new Calculator();
 
-input.addEventListener("pointerdown", (e) => {
 input.addEventListener("pointerdown", e => {
   switch (e.target.parentElement.id) {
   case "numbers":
