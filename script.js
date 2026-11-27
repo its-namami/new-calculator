@@ -52,6 +52,7 @@ const input = document.querySelector("#input");
 const calculator = new Calculator();
 
 input.addEventListener("pointerdown", (e) => {
+input.addEventListener("pointerdown", e => {
   switch (e.target.parentElement.id) {
   case "numbers":
     calculator.numbers[e.target.id]();
