@@ -1,7 +1,7 @@
 class Calculator {
   #numbers = [
-    { number: "", decimalAt: -1 },
-    { number: "", decimalAt: -1 },
+    { number: "", decimalAt: null, isNegative: false },
+    { number: "", decimalAt: null, isNegative: false },
   ];
   
   operator = null;
