@@ -79,6 +79,10 @@ const output = document.querySelector("#output");
 const input = document.querySelector("#input");
 const calculator = new Calculator();
 
+const updateUi = () => {
+  output.textContent = `${calculator.operator || ''}${calculator.activeNumber.number}`;
+};
+
 input.addEventListener("pointerdown", e => {
   switch (e.target.parentElement.id) {
   case "numbers":
@@ -97,4 +101,6 @@ input.addEventListener("pointerdown", e => {
     calculator.control[e.target.id]();
     break;
   }
+
+  updateUi();
 });
