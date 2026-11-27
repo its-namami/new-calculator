@@ -51,6 +51,11 @@ class Calculator {
     },
     
     del: () => {
+      if (this.activeNumber.number != '' && this.operator) {
+        this.operator = null;
+      }
+
+      this.activeNumber.number = this.activeNumber.number.slice(0, -1);
     },
   };
 }
