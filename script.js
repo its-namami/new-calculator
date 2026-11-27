@@ -33,7 +33,12 @@ class Calculator {
       if (this.operator) {
         this.control["="]();
       }
+
+      if (this.#numbers[0].number == "") {
+        this.#numbers[0].number = `-${this.#numbers[0].number}`;
+      } else {
         this.operator = "-";
+      }
     },
     "*": () => {
       if (this.operator) {
