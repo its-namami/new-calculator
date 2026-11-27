@@ -21,6 +21,40 @@ class Calculator {
     9: () => this.activeNumber.number += "9",
   };
 
+  #publish(result) {
+    this.control.c();
+
+    this.#numbers[0].number = result.toString();
+  };
+  
+  #operators = {
+    "+": () => {
+      const result = +this.#numbers[0].number + +this.#numbers[1].number;
+
+      this.#publish(result);
+    },
+
+    "-": () => {
+      const result = +this.#numbers[0].number - +this.#numbers[1].number;
+
+      this.#publish(result);
+    },
+
+    "*": () => {
+      const result = +this.#numbers[0].number * +this.#numbers[1].number;
+
+      this.#publish(result);
+    },
+
+    "/": () => {
+      const result = +this.#numbers[0].number / +this.#numbers[1].number;
+
+      this.#publish(result);
+    },
+
+    null() {},
+  };
+  
   operators = {
     "+": () => {
       if (this.operator) {
@@ -65,6 +99,7 @@ class Calculator {
 
   control = {
     "=": () => {
+      this.#operators[this.operator]();
     },
 
     c: () => {
