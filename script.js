@@ -40,6 +40,14 @@ class Calculator {
     set: () => {
       const number = this.activeNumber;
       number.decimalAt = number.number.length;
+  control = {
+    "=": () => {
+    },
+
+    c: () => {
+    },
+    
+    del: () => {
     },
   };
 }
@@ -61,6 +69,10 @@ input.addEventListener("pointerdown", e => {
     
   case "decimal":
     calculator.decimal.set();
+    break;
+    
+  case "control":
+    calculator.control[e.target.id]();
     break;
   }
 });
