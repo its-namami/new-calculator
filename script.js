@@ -38,8 +38,11 @@ class Calculator {
 
   decimal = {
     set: () => {
-      const number = this.activeNumber;
-      number.decimalAt = number.number.length;
+      if (this.activeNumber.number.split(".").length - 1 < 1)
+        this.activeNumber.number += "."
+    },
+  };
+
   control = {
     "=": () => {
     },
